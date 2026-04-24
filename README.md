@@ -668,8 +668,27 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır - detaylar için [LICENSE]
 
 - **GitHub Issues:** [Hata bildirin veya özellik isteyin](https://github.com/tunjayoff/hikmet-multilanguage/issues)
 - **Discussions:** [Soru sorun ve fikir paylaşın](https://github.com/tunjayoff/hikmet-multilanguage/discussions)
-- **Email:** tunjayoff@gmail.com
+- **Email:** tunjayoff@gmail.com / kadir.ak.tech@gmail.com
 
+
+## 📌 Bu Repo Hakkında
+
+Bu repository, çok dilli bir proje kapsamında **ortak geliştirilmiş yapının public (açık) portföy versiyonudur**.
+
+Proje, aşağıdaki geliştirici ile birlikte oluşturulmuştur:  
+👉 https://github.com/tunjayoff
+
+Bu versiyon, herkese açık şekilde paylaşılabilmesi için **bilinçli olarak sadeleştirilmiş ve güvenli hale getirilmiştir**. Bu kapsamda aşağıdaki bileşenler özellikle çıkarılmıştır:
+
+- Private backend implementasyonları  
+- Ortam yapılandırmaları (.env dosyaları)  
+- API anahtarları, tokenlar ve diğer hassas bilgiler  
+- Deployment ve altyapı konfigürasyonları  
+- Log dosyaları, veri setleri ve runtime çıktıları  
+
+Bu repository’nin amacı, projenin **genel mimarisini, frontend yapısını ve sistem tasarım yaklaşımını** güvenli ve anlaşılır bir şekilde sunmaktır.
+
+Daha detaylı teknik dokümantasyon ilerleyen süreçte eklenecektir.
 ---
 
 <div align="center">
